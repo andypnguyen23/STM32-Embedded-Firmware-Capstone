@@ -6205,6 +6205,16 @@
 		)
 		(uuid "69431ea7-0502-444f-8b25-87ebf621f6ab")
 	)
+	(label "swo"
+		(at 219.71 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "877f5b6c-abc1-47fe-85ad-f7822887176e")
+	)
 	(label "SPI_SCK"
 		(at 233.68 120.65 0)
 		(effects
@@ -6245,6 +6255,16 @@
 		)
 		(uuid "b31c40c5-dc1e-4ca2-9e94-d19fce4bc271")
 	)
+	(label "SWCLK"
+		(at 212.09 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5630a63-912e-4977-bb45-4771edb7b2cf")
+	)
 	(label "SPI_MISO"
 		(at 233.68 128.27 0)
 		(effects
@@ -6284,6 +6304,16 @@
 			(justify left bottom)
 		)
 		(uuid "d86ce23b-8faf-42e1-9476-92c5bae652e8")
+	)
+	(label "SWDIO"
+		(at 213.36 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9378b55-5ad5-4749-972e-4e0fa946fb6c")
 	)
 	(label "SPI_MOSI"
 		(at 210.82 110.49 0)
